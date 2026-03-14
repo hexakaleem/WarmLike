@@ -136,7 +136,7 @@ app.use((req, res, next) => {
   }
 
   server.listen(listenOptions, async () => {
-    log(`serving on port ${port}`);
+    log(`Server listening on ${listenOptions.host}:${port}`);
     // Start the campaign scheduler
     startScheduler();
   });
