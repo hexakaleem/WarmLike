@@ -22,6 +22,7 @@ fi
 echo "Setting up the Project..."
 mkdir -p logs
 npm install
+npm install dotenv # Ensure dotenv is installed for environment variable loading via ecosystem
 
 echo "Building Application..."
 # This builds both frontend (vite) and backend (esbuild)

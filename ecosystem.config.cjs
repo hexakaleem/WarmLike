@@ -11,6 +11,7 @@ module.exports = {
     error_file: './logs/app-error.log',
     out_file: './logs/app-out.log',
     merge_logs: true,
+    node_args: '-r dotenv/config',
     env_file: './.env',
     env: {
       NODE_ENV: "production",
