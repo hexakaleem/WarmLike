@@ -6,7 +6,8 @@ module.exports = {
     exec_mode: "fork", // Use fork mode for ESM compatibility if needed, though node handles it fine with type: module
     env: {
       NODE_ENV: "production",
-      PORT: 8000,
+      // Allow PORT to be overridden by the environment (e.g. Elastic Beanstalk)
+      PORT: process.env.PORT || 5000,
       HOST: "0.0.0.0"
     }
   }]

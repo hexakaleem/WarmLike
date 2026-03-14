@@ -127,7 +127,7 @@ app.use((req, res, next) => {
   const port = parseInt(process.env.PORT || '5000', 10);
   const listenOptions: { port: number; host: string; reusePort?: boolean } = {
     port,
-    host: process.env.HOST || "0.0.0.0",
+    host: "0.0.0.0", // Always bind to 0.0.0.0 to ensure external access (e.g. Docker, EB, EC2)
   };
 
   // `reusePort` is not supported on Windows and can cause ENOTSUP errors.
