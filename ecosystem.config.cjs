@@ -11,8 +11,8 @@ module.exports = {
     error_file: './logs/app-error.log',
     out_file: './logs/app-out.log',
     merge_logs: true,
-    node_args: '-r dotenv/config',
-    env_file: './.env',
+    node_args: '--env-file=.env',
+
     env: {
       NODE_ENV: "production",
       // Allow PORT to be overridden by the environment (e.g. Elastic Beanstalk)
